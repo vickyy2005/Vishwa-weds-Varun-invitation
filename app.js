@@ -177,7 +177,7 @@ function tick(){
 }
 tick();setInterval(tick,1000);
 
-const GROOM_RSVP_PHONE='918238813417';
+const GROOM_RSVP_PHONE='919960195937';
 const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch{return null}},set(k,v){localStorage.setItem(k,JSON.stringify(v))}};
 const guest=$('#guests'),noteInput=$('#rsvp-note');
 $('#minus').onclick=()=>guest.value=Math.max(1,Number(guest.value||1)-1);
